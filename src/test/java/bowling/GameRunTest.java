@@ -87,4 +87,10 @@ class GameRunTest {
     private void faireUnStrike() {
         partie.enregistreLancer(10);
     }
+    @Test
+void testProchainLancerApresFinPartie() {
+    lancerPlusieurs(20, 0);
+    assertTrue(partie.estTerminee());
+    assertEquals(0, partie.numeroProchainLancer());
+}
 }
